@@ -1,0 +1,7 @@
+.DS_Store
+prebuilt/
+*.img
+*.zip
+*.apk
+__pycache__/
+*.pyc
